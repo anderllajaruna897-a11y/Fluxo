@@ -42,6 +42,19 @@ public class GestorInventario {
         }
     return null;
     }
+    
+    public Producto buscarProducto(int id) {
+
+    for (Producto p : productos) {
+
+        if (p.getIdProducto() == id) {
+
+            return p;
+        }
+    }
+
+    return null;
+    }
 
     public void listarProductos() {
 
@@ -97,7 +110,38 @@ public class GestorInventario {
     }
    
    
+    public boolean existeCodigo(String codigo) {
+        for (Producto p : productos) {
+            if (p.getCodigo().equalsIgnoreCase(codigo)) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    public boolean existeCodigoOtroProducto(String codigo, int idProducto) {
+        for (Producto p : productos) {
+            if (p.getCodigo().equalsIgnoreCase(codigo)
+                    && p.getIdProducto() != idProducto) {
+                return true;
+            }
+        }
+        return false;
+    }
     
+    public boolean modificarProducto(Producto productoModificado) {
+        for (int i = 0; i < productos.size(); i++) {
+
+            if (productos.get(i).getIdProducto()
+                    == productoModificado.getIdProducto()) {
+
+                productos.set(i, productoModificado);
+                return true;
+            }
+        }
+
+        return false;
+    }
 
     
 }

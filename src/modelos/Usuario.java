@@ -54,6 +54,11 @@ public abstract class Usuario {
         return "ID: " +idUsuario +
                ", Usuario: " + username;
     }
-    
+    public String getPassword() {
+    return password;
+    }
+    public void activar(){
+        activo = true;
+    }
 }
 

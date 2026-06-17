@@ -3,19 +3,14 @@
     <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
     <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
         <group>
-            <file>file:/C:/Users/Ander/Desktop/2026-1/POO/Fluxo%202026/src/fluxo/pkg2026/Fluxo2026.java</file>
-            <file>file:/C:/Users/Ander/Desktop/2026-1/POO/Fluxo%202026/src/modelos/Inventario.java</file>
-            <file>file:/C:/Users/Ander/Desktop/2026-1/POO/Fluxo%202026/src/Formularios/Consola.java</file>
+            <file>file:/C:/Users/Ander/Desktop/2026-1/POO/Fluxo%202026/src/FmrFluxo/Frmlogin.java</file>
+            <file>file:/C:/Users/Ander/Desktop/2026-1/POO/Fluxo%202026/src/FmrFluxo/FrmUsuarios.java</file>
+            <file>file:/C:/Users/Ander/Desktop/2026-1/POO/Fluxo%202026/src/FmrFluxo/fmMenuAdmin.java</file>
+            <file>file:/C:/Users/Ander/Desktop/2026-1/POO/Fluxo%202026/src/modelos/Encargadoalmacen.java</file>
+            <file>file:/C:/Users/Ander/Desktop/2026-1/POO/Fluxo%202026/src/modelos/Administrador.java</file>
             <file>file:/C:/Users/Ander/Desktop/2026-1/POO/Fluxo%202026/src/gestores/GestorUsuario.java</file>
             <file>file:/C:/Users/Ander/Desktop/2026-1/POO/Fluxo%202026/src/modelos/Usuario.java</file>
-            <file>file:/C:/Users/Ander/Desktop/2026-1/POO/Fluxo%202026/src/modelos/Producto.java</file>
-            <file>file:/C:/Users/Ander/Desktop/2026-1/POO/Fluxo%202026/src/gestores/GestorInventario.java</file>
-            <file>file:/C:/Users/Ander/Desktop/2026-1/POO/Fluxo%202026/src/modelos/MovimientoInventario.java</file>
-            <file>file:/C:/Users/Ander/Desktop/2026-1/POO/Fluxo%202026/src/gestores/BusquedaService.java</file>
-            <file>file:/C:/Users/Ander/Desktop/2026-1/POO/Fluxo%202026/src/gestores/GestorCliente.java</file>
-            <file>file:/C:/Users/Ander/Desktop/2026-1/POO/Fluxo%202026/src/modelos/Proveedor.java</file>
-            <file>file:/C:/Users/Ander/Desktop/2026-1/POO/Fluxo%202026/src/gestores/GestorProveedor.java</file>
-            <file>file:/C:/Users/Ander/Desktop/2026-1/POO/Fluxo%202026/src/gestores/GestorVentas.java</file>
+            <file>file:/C:/Users/Ander/Desktop/2026-1/POO/Fluxo%202026/src/modelos/Atc.java</file>
         </group>
     </open-files>
 </project-private>

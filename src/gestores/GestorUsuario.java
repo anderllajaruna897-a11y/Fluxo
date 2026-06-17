@@ -21,11 +21,39 @@ public class GestorUsuario {
     public void registrarUsuario(Usuario usuario) {
         usuarios.add(usuario);
     }
+    public ArrayList<Usuario> getUsuarios() {
+        return usuarios;
+    }
+
+    public Usuario buscarUsuario(int id) {
+
+        for (Usuario u : usuarios) {
+            if (u.getId() == id) {
+                return u;
+            }
+        }
+
+        return null;
+    }
 
     public void listarUsuarios() {
         for(Usuario u : usuarios) {
             System.out.println(u);
         }
+    }
+    
+    public boolean modificarUsuario(Usuario usuarioModificado) {
+
+    for (int i = 0; i < usuarios.size(); i++) {
+
+        if (usuarios.get(i).getId()
+                == usuarioModificado.getId()) {
+
+            usuarios.set(i, usuarioModificado);
+            return true;
+        }
+    }
+        return false;
     }
     
 }

@@ -57,6 +57,10 @@ public class Producto {
     {
     return precio;
     }
+    
+    public int getIdProducto() {
+        return idProducto;
+    }
 
     public int getStock() {
         return stock;
@@ -73,6 +77,10 @@ public class Producto {
     }
     public String getCategoria(){
         return categoria;
+    }
+
+    public String getModelo() {
+        return modelo;
     }
 
 
